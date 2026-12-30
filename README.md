@@ -1,2 +1,9 @@
-# Smart-ToDo-List
-A simple task management application built using Python and Flask.
+# Smart To-Do List — Starter Prototype
+
+A browser-based task list. Tasks are stored in the browser using localStorage.
+
+## Run
+Open `index.html` in a browser.
+
+## Status
+Starter prototype. Add validation, tests, accessibility improvements, and optional backend sync as future work.
